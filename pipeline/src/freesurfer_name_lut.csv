@@ -1,0 +1,101 @@
+fs_label,name
+Left-Cerebral-White-Matter,Left Cerebral White Matter
+Left-Cerebellum-White-Matter,Left Cerebellum White Matter
+Left-Cerebellum-Cortex,Left Cerebellum Cortex
+Left-Thalamus,Left Thalamus
+Left-Caudate,Left Caudate
+Left-Putamen,Left Putamen
+Left-Pallidum,Left Pallidum
+Left-Hippocampus,Left Hippocampus
+Left-Amygdala,Left Amygdala
+Left-Accumbens-area,Left Accumbens Area
+Left-VentralDC,Left Ventral Diencephalon
+Right-Cerebral-White-Matter,Right Cerebral White Matter
+Right-Cerebellum-White-Matter,Right Cerebellum White Matter
+Right-Cerebellum-Cortex,Right Cerebellum Cortex
+Right-Thalamus,Right Thalamus
+Right-Caudate,Right Caudate
+Right-Putamen,Right Putamen
+Right-Pallidum,Right Pallidum
+Right-Hippocampus,Right Hippocampus
+Right-Amygdala,Right Amygdala
+Right-Accumbens-area,Right Accumbens Area
+Right-VentralDC,Right Ventral Diencephalon
+Midbrain,Midbrain
+Pons,Pons
+Medulla,Medulla
+SCP,Superior Cerebellar Peduncle
+CC_Posterior,Corpus Callosum Posterior
+CC_Mid_Posterior,Corpus Callosum Mid-Posterior
+CC_Central,Corpus Callosum Central
+CC_Mid_Anterior,Corpus Callosum Mid-Anterior
+CC_Anterior,Corpus Callosum Anterior
+ctx-lh-bankssts,Left Banks of Superior Temporal Sulcus
+ctx-lh-caudalanteriorcingulate,Left Caudal Anterior Cingulate Cortex
+ctx-lh-caudalmiddlefrontal,Left Caudal Middle Frontal Gyrus
+ctx-lh-cuneus,Left Cuneus
+ctx-lh-entorhinal,Left Entorhinal Cortex
+ctx-lh-fusiform,Left Fusiform Gyrus
+ctx-lh-inferiorparietal,Left Inferior Parietal Lobule
+ctx-lh-inferiortemporal,Left Inferior Temporal Cortex
+ctx-lh-isthmuscingulate,Left Isthmus of Cingulate Gyrus
+ctx-lh-lateraloccipital,Left Lateral Occipital Sulcus
+ctx-lh-lateralorbitofrontal,Left Lateral Orbitofrontal Cortex
+ctx-lh-lingual,Left Lingual Gyrus
+ctx-lh-medialorbitofrontal,Left Medial Orbitofrontal Cortex
+ctx-lh-middletemporal,Left Middle Temporal Gyrus
+ctx-lh-parahippocampal,Left Parahippocampal Gyrus
+ctx-lh-paracentral,Left Paracentral Lobule
+ctx-lh-parsopercularis,Left Pars Opercularis
+ctx-lh-parsorbitalis,Left Pars Orbitalis
+ctx-lh-parstriangularis,Left Pars Triangularis
+ctx-lh-pericalcarine,Left Pericalcarine Cortex
+ctx-lh-postcentral,Left Postcentral Gyrus
+ctx-lh-posteriorcingulate,Left Posterior Cingular Cortex
+ctx-lh-precentral,Left Precentral Gyrus
+ctx-lh-precuneus,Left Precuneus
+ctx-lh-rostralanteriorcingulate,Left Rostral Anterior Cingulate Cortex
+ctx-lh-rostralmiddlefrontal,Left Rostral Middle Frontal Gyrus
+ctx-lh-superiorfrontal,Left Superior Frontal Gyrus
+ctx-lh-superiorparietal,Left Superior Parietal Lobule
+ctx-lh-superiortemporal,Left Superior Temporal Gyrus
+ctx-lh-supramarginal,Left Supramarginal Gyrus
+ctx-lh-frontalpole,Left Frontal Pole
+ctx-lh-temporalpole,Left Temporal Pole
+ctx-lh-transversetemporal,Left Transverse Temporal Gyrus
+ctx-lh-insula,Left Insular Cortex
+ctx-rh-bankssts,Right Banks of Superior Temporal Sulcus
+ctx-rh-caudalanteriorcingulate,Right Caudal Anterior Cingulate Cortex
+ctx-rh-caudalmiddlefrontal,Right Caudal Middle Frontal Gyrus
+ctx-rh-cuneus,Right Cuneus
+ctx-rh-entorhinal,Right Entorhinal Cortex
+ctx-rh-fusiform,Right Fusiform Gyrus
+ctx-rh-inferiorparietal,Right Inferior Parietal Lobule
+ctx-rh-inferiortemporal,Right Inferior Temporal Cortex
+ctx-rh-isthmuscingulate,Right Isthmus of Cingulate Gyrus
+ctx-rh-lateraloccipital,Right Lateral Occipital Sulcus
+ctx-rh-lateralorbitofrontal,Right Lateral Orbitofrontal Cortex
+ctx-rh-lingual,Right Lingual Gyrus
+ctx-rh-medialorbitofrontal,Right Medial Orbitofrontal Cortex
+ctx-rh-middletemporal,Right Middle Temporal Gyrus
+ctx-rh-parahippocampal,Right Parahippocampal Gyrus
+ctx-rh-paracentral,Right Paracentral Lobule
+ctx-rh-parsopercularis,Right Pars Opercularis
+ctx-rh-parsorbitalis,Right Pars Orbitalis
+ctx-rh-parstriangularis,Right Pars Triangularis
+ctx-rh-pericalcarine,Right Pericalcarine Cortex
+ctx-rh-postcentral,Right Postcentral Gyrus
+ctx-rh-posteriorcingulate,Right Posterior Cingular Cortex
+ctx-rh-precentral,Right Precentral Gyrus
+ctx-rh-precuneus,Right Precuneus
+ctx-rh-rostralanteriorcingulate,Right Rostral Anterior Cingulate Cortex
+ctx-rh-rostralmiddlefrontal,Right Rostral Middle Frontal Gyrus
+ctx-rh-superiorfrontal,Right Superior Frontal Gyrus
+ctx-rh-superiorparietal,Right Superior Parietal Lobule
+ctx-rh-superiortemporal,Right Superior Temporal Gyrus
+ctx-rh-supramarginal,Right Supramarginal Gyrus
+ctx-rh-frontalpole,Right Frontal Pole
+ctx-rh-temporalpole,Right Temporal Pole
+ctx-rh-transversetemporal,Right Transverse Temporal Gyrus
+ctx-rh-insula,Right Insular Cortex
+
